@@ -1,6 +1,6 @@
 <img src="./headerimage.jpg" alt="anusha tyagi" width="100%">
 
-# anusha tyagi ★
+# hi, i'm anusha ★
 
 *wiring things up until they work, then figuring out why.*
 
