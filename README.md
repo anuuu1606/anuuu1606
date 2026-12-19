@@ -1,16 +1,13 @@
-## Hi there 👋
+<img src="./header.jpg" alt="anusha tyagi" width="100%">
 
-<!--
-**anuuu1606/anuuu1606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# i'm anusha tyagi
 
-Here are some ideas to get you started:
+*wiring things up until they work, then figuring out why.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+electrical engineering undergrad (class of 2028), based in noida. i like the part of engineering where hardware and software meet: firmware, motor drivers, sensors, and the occasional board that refuses to boot.
+
+currently building **[stm32-f411-lab](https://github.com/anuuu1606/stm32-f411-lab)**, an embedded firmware lab that goes from register-level C to HAL, RTOS and Zephyr. outside that, i'm part of my college robotics club, running workshops and building bots.
+
+**stack** · C · Embedded C · Python · STM32 · Raspberry Pi · ESP32 · Fusion360 · ROS2 · MATLAB 
+
+[Gmail](mailto:tyagi.anusha06@gmail.com) · [LinkedIn]([https://linkedin.com/in/your-handle](https://www.linkedin.com/in/anusha-tyagi-a2369238b/))
